@@ -24,7 +24,7 @@ Another purpose of anotherkrunkerclient is to be beneficial for streamers who ha
 
 Moreover, the client offers various Krunker-related commands that viewers can use, and the client will respond accordingly. For instance, `!link` will respond with a link to your Krunker game, and moderators and broadcasters can use `!ping`, which will prompt a response of `pong!`
 
-Presently, only streaming on Twitch is supported, but custom commands and support for YouTube Live are on the horizon.
+At present, the client is only compatible with Twitch. However, plans for incorporating custom commands and YouTube Live support are on the horizon.
 
 ---
 
