@@ -24,7 +24,7 @@ Examples of **incorrect** usage:
 
 ```json
 [
-    "ftp://user@host/foo/bar.txt",
+    "ftp://user@host/foo/filters.txt",
     5,
     "krunker.io###termsInfo",
     "/home/philip-fry/filters.txt"
