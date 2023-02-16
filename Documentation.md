@@ -24,7 +24,7 @@ At anotherkrunkerclient, privacy is paramount. The client's specialized privacy 
 
 ## Filter Lists
 
-Web extensions such as [uBlock Origin](https://ublockorigin.com/) help to protect your privacy by using "Filter lists" to remove malicious content such as ads and trackers from most websites. With the @cliqz-adblocker-electron dependency, anotherkrunkerclient can achieve similar results.
+Web extensions such as [uBlock Origin](https://ublockorigin.com/) help to protect your privacy by using "Filter lists" to remove malicious content such as ads and trackers from most websites. With the `@cliqz-adblocker-electron` dependency, anotherkrunkerclient can achieve similar results.
 
 By default, the heaviest combination of filter lists is used (easylist, ublock-origin and peter-lowe) to ensure maximum efficiency. What's great is that you can further add to the predefined lists in the settings. To apply additional filters, you can use a JSON Array (`string[]`) and input it in the settings. Please refer to the following list for syntax details.
 
