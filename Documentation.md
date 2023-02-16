@@ -2,7 +2,7 @@ The anotherkrunkerclient boasts a plethora of customization features to help you
 
 ---
 
-# Ensuring Privacy
+# Privacy
 
 At anotherkrunkerclient, privacy is paramount. The client's specialized privacy features set it apart from many other modern clients.
 
@@ -47,3 +47,13 @@ anotherkrunkerclient falsifies the User-Agent readout in an attempt to hide it's
 To achieve the User-Agent spoof, the client employs the `top-user-agents` dependency, which updates an array of commonly used user agents at regular intervals. The process of generating a fake user agent involves first detecting the operating system and then iterating through the list until a suitable match is found for the detected operating system and Chrome. The generated user agent is then stored in the configuration and is read when the app launches.
 
 It is worth noting that the spoofed user agent will only last for 14 days before expiring and being refreshed.
+
+---
+
+# Userscripts - Work in Progress
+
+Userscripts are a critical component of Krunker's functionality. While they are commonly associated with in-game cheats, they can also unlock a wealth of additional features for users. This includes anything from displaying key overlays and enabling remote procedure calls to game optimizations and modifying skybox colors.
+
+To fully support userscripts, anotherkrunkerclient is working to implement the GreaseMonkey API. This involves everything from parsing metadata blocks to exposing GM tools to the userscript and executing scripts anonymously in accordance with the documentation.
+
+However, this is not without its challenges, as there are gaps to be addressed between the functionality of node and browsers.
