@@ -28,11 +28,7 @@ At present, the client is only compatible with Twitch. However, plans for incorp
 
 ---
 
-# Privacy
-
-At anotherkrunkerclient, privacy is paramount. The client's specialized privacy features set it apart from many other modern clients.
-
-## Filter Lists
+# Filter Lists
 
 Web extensions such as [uBlock Origin](https://ublockorigin.com/) help to protect your privacy by using "Filter lists" to remove malicious content such as ads and trackers from most websites. With the `@cliqz-adblocker-electron` dependency, anotherkrunkerclient can achieve similar results.
 
@@ -66,7 +62,9 @@ Examples of **correct** usage:
 ]
 ```
 
-## User-Agent Spoof
+---
+
+# User-Agent Spoof
 
 anotherkrunkerclient falsifies the User-Agent readout in an attempt to hide it's an electron wrapper. This cannot be disabled, and attempting to may result in malfunction.
 
