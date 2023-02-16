@@ -1,16 +1,16 @@
-anotherkrunkerclient features a suite of customization features that allow you to get the most out of krunker. Specifications and usage are detailed below.
+The anotherkrunkerclient boasts a plethora of customization features to help you optimize your experience in Krunker. Below, we have provided detailed information about the client's specifications and how to use it.
 
 ---
 
-# Privacy
+# Ensuring Privacy
 
-anotherkrunkerclient prides itself on its stock privacy features that distinguishes it from many other modern clients.
+At anotherkrunkerclient, privacy is paramount. The client's specialized privacy features set it apart from many other modern clients.
 
 ## Filter Lists
 
-Web extensions such as [uBlock Origin](https://ublockorigin.com/) help protect your privacy by utilizing "Filter lists" that edit out malicious content such as ads and trackers from most sites. By using the `@cliqz-adblocker-electron` dependency, anotherkrunkerclient can achieve a similar result.
+Web extensions such as [uBlock Origin](https://ublockorigin.com/) help to protect your privacy by using "Filter lists" to remove malicious content such as ads and trackers from most websites. With the @cliqz-adblocker-electron dependency, anotherkrunkerclient can achieve similar results.
 
-By default, the heaviest filter lists are applied (easylist, ublock-origin, peter-lowe) to ensure maximal efficiency. The neat thing is that, you can further add to the predefined lists in the settings. By inputting a JSON Array (`string[]`) more filters can be applied.
+By default, the heaviest combination of filter lists is used (easylist, ublock-origin and peter-lowe) to ensure maximum efficiency. What's great is that you can further add to the predefined lists in the settings. To apply additional filters, you can use a JSON Array (`string[]`) and input it in the settings. Please refer to the following list for syntax details.
 
 Permitted:
 
@@ -42,4 +42,8 @@ Examples of **correct** usage:
 
 ## User-Agent Spoof
 
-.
+anotherkrunkerclient falsifies the User-Agent readout in an attempt to hide it's an electron wrapper. This cannot be disabled, and attempting to may result in malfunction.
+
+To achieve the User-Agent spoof, the client employs the `top-user-agents` dependency, which updates an array of commonly used user agents at regular intervals. The process of generating a fake user agent involves first detecting the operating system and then iterating through the list until a suitable match is found for the detected operating system and Chrome. The generated user agent is then stored in the configuration and is read when the app launches.
+
+It is worth noting that the spoofed user agent will only last for 14 days before expiring and being refreshed.
