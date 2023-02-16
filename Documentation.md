@@ -18,6 +18,16 @@ The default path for anotherkrunkerclient is `%HOMEPATH%/Documents/<client name>
 
 ---
 
+# Stream Integration
+
+Another purpose of anotherkrunkerclient is to be beneficial for streamers who have otherwise limited resources. Upon completion of stream OAuth process, a new chat tab will appear: the chat associated with your stream. This chat replicates the messages from your channel, so any messages typed by you or your viewers will be displayed in the in-game chat. If you type a message on the in-game chat while your stream chat is open, it will automatically be sent to your stream chat instead.
+
+Moreover, the client offers various Krunker-related commands that viewers can use, and the client will respond accordingly. For instance, `!link` will respond with a link to your Krunker game, and moderators and broadcasters can use `!ping`, which will prompt a response of `pong!`
+
+Presently, only streaming on Twitch is supported, but custom commands and support for YouTube Live are on the horizon.
+
+---
+
 # Privacy
 
 At anotherkrunkerclient, privacy is paramount. The client's specialized privacy features set it apart from many other modern clients.
