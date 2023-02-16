@@ -2,6 +2,22 @@ The anotherkrunkerclient boasts a plethora of customization features to help you
 
 ---
 
+# Resource Swapper
+
+Resource swappers, also known as assets swappers, are a powerful tool that anotherkrunkerclient fully supports, much like most other clients.
+
+These swappers offer end-users the ability to customize Krunker's assets by blending them with their own local resources. This means that users can swap out default game fonts, exchange gun sounds, or even extend the site with their own custom stylesheet.
+
+Moreover, anotherkrunkerclient takes the resource-swapping experience a step further by allowing users to set their own resource swapper path. This feature is particularly handy for those who switch between different Krunker clients and wish to avoid managing multiple folders containing the same assets or symbiotic links.
+
+The client is also capable of fixing origin (CORS) issues with [browserfps.io](browserfps.io), the alternative domain for Krunker, to ensure seamless functionality.
+
+By default, the resource-swapper path for anotherkrunkerclient is `%HOMEPATH%/Documents/<client name>` (\<client name\> being anotherkrunkerclient in this case. However, since this repository can also serve as boilerplate code, this path may vary.
+
+The default path for anotherkrunkerclient is `%HOMEPATH%/Documents/<client name>` (\<client name\>, in this case being anotherkrunkerclient, but as this repository can serve as boilerplate code, that may vary.
+
+---
+
 # Privacy
 
 At anotherkrunkerclient, privacy is paramount. The client's specialized privacy features set it apart from many other modern clients.
