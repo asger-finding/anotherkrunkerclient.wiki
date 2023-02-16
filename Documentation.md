@@ -1,5 +1,3 @@
-# Using anotherkrunkerclient to its fullest potential
-
 anotherkrunkerclient features a suite of customization features that allow you to get the most out of krunker. Specifications and usage are detailed below.
 
 ---
