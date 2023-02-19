@@ -51,7 +51,7 @@ ftp://user@host/foo/filters.txt,5,krunker.io###termsInfo,/home/philip-fry/filter
 Examples of **correct** usage:
 
 ```
-https://pastebin.com/raw/b9Ap0hBC,swapper://filters.txt
+https://pastebin.com/raw/K2N0RyTC,swapper://filters.txt
 ```
 
 ---
