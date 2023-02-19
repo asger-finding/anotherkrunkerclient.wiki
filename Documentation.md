@@ -32,7 +32,7 @@ At present, the client is only compatible with Twitch. However, plans for incorp
 
 Web extensions such as [uBlock Origin](https://ublockorigin.com/) help to protect your privacy by using "Filter lists" to remove malicious content such as ads and trackers from most websites. With the `@cliqz-adblocker-electron` dependency, anotherkrunkerclient can achieve similar results.
 
-By default, the heaviest combination of filter lists is used (easylist, ublock-origin and peter-lowe) to ensure maximum efficiency. What's great is that you can further add to the predefined lists in the settings. To apply additional filters, you can use a JSON Array (`string[]`) and input it in the settings. Please refer to the following list for syntax details.
+By default, the heaviest combination of filter lists is used (easylist, ublock-origin and peter-lowe) to ensure maximum efficiency. What's great is that you can further add to the predefined lists in the settings. To apply additional filters, you can split lists with a comma and input it in the settings. Please refer to the following list for syntax details.
 
 Permitted:
 
@@ -44,22 +44,14 @@ Permitted:
 
 Examples of **incorrect** usage:
 
-```json
-[
-    "ftp://user@host/foo/filters.txt",
-    5,
-    "krunker.io###termsInfo",
-    "/home/philip-fry/filters.txt"
-]
+```
+ftp://user@host/foo/filters.txt,5,krunker.io###termsInfo,/home/philip-fry/filters.txt
 ```
 
 Examples of **correct** usage:
 
-```json
-[
-    "https://pastebin.com/raw/b9Ap0hBC",
-    "swapper://filters.txt"
-]
+```
+https://pastebin.com/raw/b9Ap0hBC,swapper://filters.txt
 ```
 
 ---
